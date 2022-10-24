@@ -1,14 +1,4 @@
-![Gambar Fitur](https://mataharileisure.co.id/inacare/fitur_3.png)
-
-
-
-
-
-
-
-
-
-
+![Gambar Fitur](https://mataharileisure.co.id/inacare/Fitur_1.png)
 
 
 
